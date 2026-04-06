@@ -1,0 +1,6 @@
+La principal diferencia entre ambos tipos de lenguajes radica en el momento en que se realiza la 
+traducción del código: los compilados lo hacen antes de la ejecución, mientras que los interpretados 
+lo hacen durante la ejecución. Go pertenece a la categoría de lenguajes compilados, combinando eficiencia
+con rapidez en el proceso de desarrollo.
+Ejemplos de interpretados: Python, Javascript.
+Ejemplos de compilados: Go, Java, C.
